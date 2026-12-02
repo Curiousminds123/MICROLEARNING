@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f2">
+  <title>Ideas para llevar — Aprende algo nuevo cada día</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="Ideas para llevar, inicio"><span class="brand-mark">✳</span> ideas<span class="brand-light">para llevar</span><span class="brand-dot">.</span></a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#explorar">Explorar</a>
+      <a href="#colecciones">Colecciones</a>
+      <button class="nav-saved" id="saved-nav" type="button">Guardados <span id="saved-count">0</span></button>
+    </nav>
+    <a class="header-button" href="#explorar">Empezar a explorar <span>↗</span></a>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="spark">✳</span> UN POCO DE CURIOSIDAD CADA DÍA</div>
+        <h1>Grandes ideas,<br><em>pequeños momentos.</em></h1>
+        <p>Un espacio para descubrir ideas que te hacen pensar, aprender y mirar el mundo de otra manera.</p>
+        <a class="primary-button" href="#explorar">Encuentra tu próxima idea <span>↗</span></a>
+        <div class="hero-note"><span class="avatars"><i>✳</i><i>✦</i><i>✺</i></span><span>Para mentes que nunca dejan de aprender</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <span class="art-star star-one">✳</span><span class="art-star star-two">✦</span>
+        <div class="art-card art-card-back"><span>UNA IDEA A LA VEZ</span><div class="art-lines"></div><div class="art-lines short"></div></div>
+        <div class="art-card art-card-front"><span class="art-label">UNA IDEA PARA HOY</span><div class="art-sun">✹</div><strong>La curiosidad<br>lo cambia todo<span>.</span></strong><div class="art-bottom">SIGUE EXPLORANDO <span>↗</span></div></div>
+        <div class="art-badge">✦<br><span>un pequeño<br>gran descubrimiento</span></div>
+      </div>
+    </section>
+
+    <section class="discovery" id="explorar">
+      <div class="section-top">
+        <div><div class="eyebrow">TU DOSIS DE INSPIRACIÓN <span class="spark">✳</span></div><h2>Descubre algo nuevo<span class="accent">.</span></h2><p>Ideas breves para despertar grandes preguntas.</p></div>
+        <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Buscar una idea..." aria-label="Buscar una idea"></label>
+      </div>
+      <div class="filters" aria-label="Filtrar por tema">
+        <button class="filter active" data-filter="Todos" type="button" aria-pressed="true">Todo</button>
+        <button class="filter" data-filter="Aprendizaje" type="button" aria-pressed="false">✳ &nbsp;Aprendizaje</button>
+        <button class="filter" data-filter="Bienestar" type="button" aria-pressed="false">☼ &nbsp;Bienestar</button>
+        <button class="filter" data-filter="Producto" type="button" aria-pressed="false">◈ &nbsp;Producto</button>
+        <button class="filter" data-filter="Sociedad" type="button" aria-pressed="false">◎ &nbsp;Sociedad</button>
+        <button class="filter" data-filter="Pensamiento" type="button" aria-pressed="false">✦ &nbsp;Pensamiento</button>
+      </div>
+      <div class="results-heading"><div><h3 id="results-title">Ideas para ti</h3><span id="results-count"></span></div><button id="clear-saved-view" class="text-button" type="button" hidden>Ver todas las ideas →</button></div>
+      <div id="cards" class="cards"></div>
+      <div id="empty" class="empty" hidden>No hay ideas que coincidan. Prueba otra búsqueda o categoría.</div>
+    </section>
+
+    <section class="collections" id="colecciones">
+      <div><div class="eyebrow">APRENDER A TU RITMO <span class="spark">✳</span></div><h2>Un poco cada día,<br>mucho por descubrir<span class="accent">.</span></h2><p>Microlecciones originales inspiradas en una selección de las colecciones públicas de libros y datos de Victoriano Izquierdo.</p></div>
+      <div class="collection-links">
+        <div class="collection-item"><span class="collection-icon">▤</span><span><strong>Lee en pequeños pasos</strong><small>Ideas, ejemplos y preguntas para reflexionar</small></span></div>
+        <div class="collection-item"><span class="collection-icon blue">✓</span><span><strong>Guarda tu progreso</strong><small>Completa las lecciones a tu propio ritmo</small></span></div>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#inicio"><span class="brand-mark">✳</span> ideas<span class="brand-light">para llevar</span><span class="brand-dot">.</span></a><span>Hecho para aprender, una idea a la vez. ✳</span><a href="#inicio">Volver arriba ↑</a></footer>
+
+  <dialog id="idea-dialog" aria-labelledby="dialog-title">
+    <div id="dialog-content"></div>
+  </dialog>
+</body>
+</html>
